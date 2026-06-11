@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroViva - Sustentabilidade na Agricultura</title>
+    <!-- Vinculando o arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menu Estático / Fixo -->
+    <header>
+        <nav class="nav-container">
+            <a href="#inicio" class="logo">🌱 AgroViva</a>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#pilares">Pilares</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção Início (Hero) -->
+    <section id="inicio">
+        <div class="hero-content">
+            <h1>O Futuro da Agricultura é Sustentável</h1>
+            <p>Cultivando soluções inovadoras que protegem o meio ambiente, fortalecem as comunidades e garantem a produtividade das próximas gerações.</p>
+            <a href="#sobre" class="btn-cta">Saiba Mais</a>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre">
+        <h2 class="section-title">Sobre Nós</h2>
+        <div class="sobre-conteudo">
+            <p>A agricultura sustentável une o conhecimento tradicional às tecnologias mais modernas para produzir alimentos de forma eficiente sem esgotar os recursos naturais do nosso planeta.</p>
+            <p>Nosso objetivo é promover práticas agrícolas que respeitem a biodiversidade, conservem a água, reduzam a dependência de insumos químicos e melhorem a saúde do solo, gerando valor tanto para o produtor quanto para o consumidor final.</p>
+        </div>
+    </section>
+
+    <!-- Seção Pilares -->
+    <section id="pilares">
+        <h2 class="section-title">Nossos Pilares</h2>
+        <div class="grid-pilares">
+            <div class="card">
+                <div class="card-icon">🌲</div>
+                <h3>Preservação Ambiental</h3>
+                <p>Uso consciente da água, manejo ecológico do solo e proteção das áreas de mata nativa.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📉</div>
+                <h3>Viabilidade Econômica</h3>
+                <p>Sistemas eficientes que reduzem desperdícios e garantem a lucratividade a longo prazo.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🤝</div>
+                <h3>Responsabilidade Social</h3>
+                <p>Valorização do trabalhador rural e fomento ao desenvolvimento das comunidades locais.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato">
+        <h2 class="section-title">Fale Conosco</h2>
+        <form class="form-contato" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso! (Simulação)');">
+            <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" placeholder="Seu nome completo" required>
+            </div>
+            <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="seu.email@exemplo.com" required>
+            </div>
+            <div class="form-group">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" rows="5" placeholder="Como podemos ajudar no seu projeto?" required></textarea>
+            </div>
+            <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 AgroViva - Sustentabilidade no Campo. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
